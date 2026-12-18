@@ -1,0 +1,14 @@
+.gradle/
+.gradle-user/
+.kotlin/
+**/build/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.idea/
+*.iml
+.direnv/
+.agents/
+.codex/
+.aws/
