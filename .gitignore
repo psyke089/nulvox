@@ -12,3 +12,5 @@ keystore.properties
 .agents/
 .codex/
 .aws/
+tmp/
+dist/
