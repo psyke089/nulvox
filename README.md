@@ -1,17 +1,18 @@
-# Nulvox
+<h1 align="center">Nulvox</h1>
 
-Minimal native Android project written in Kotlin.
+<p align="center">A futuristic, offline 3D viewer for Android.</p>
+
+<p align="center"><a href="https://github.com/psyke089/nulvox/releases/latest">Download APK</a> · Android 7.0+ · Version 1.0.0</p>
+
+<p align="center"><img src="docs/screenshot.png" alt="Nulvox displaying a 3D model" width="300"></p>
+
+Open STL, 3MF and STEP models, orbit and zoom, hide individual parts and share the current view as a PNG. Your models stay on your device.
 
 ## Build
 
-Use the shared Android development shell on dune:
-
 ```sh
 nix develop ~/devshells/android
-./gradlew assembleDebug
+./gradlew testDebugUnitTest lintDebug assembleDebug
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
-The project uses JDK 21, Android SDK 37 and Build Tools 36.0.0, matching the
-shared shell and Drizziq's Android configuration. The shell configures AAPT2 for
-NixOS.
+See the [technical notes](docs/technical.md) for format support, limits and dependency licences.

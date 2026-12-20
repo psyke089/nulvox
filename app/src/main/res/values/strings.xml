@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">Nulvox</string>
+    <string name="open_model">Modell öffnen</string>
+    <string name="formats">STL   /   3MF   /   STEP</string>
+    <string name="loading">Modell wird geladen…</string>
+    <string name="reset">Ansicht zurücksetzen</string>
+    <string name="parts">Objekte</string>
+    <string name="dismiss">Objektliste schließen</string>
+    <string name="part_number">%1$d   %2$s</string>
+    <string name="share">Ansicht als PNG teilen</string>
+    <string name="unsupported">Dateiformat nicht unterstützt</string>
+    <string name="invalid">Modell unvollständig oder ungültig</string>
+    <string name="unreadable">Datei nicht lesbar</string>
+    <string name="too_large">Modell zu groß oder zu komplex</string>
+    <string name="step_failed">STEP nicht lesbar. Datei und Android System WebView prüfen.</string>
+    <string name="share_failed">Bild konnte nicht geteilt werden</string>
+    <string name="render_failed">3D-Ansicht nicht verfügbar</string>
+    <string name="picker_failed">Dateiauswahl nicht verfügbar</string>
 </resources>

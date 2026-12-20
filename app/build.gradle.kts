@@ -9,7 +9,7 @@ android {
         minSdk = 24
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
     }
 
     val releaseStore = System.getenv("NULVOX_STORE_FILE")
@@ -33,4 +33,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
+}
+
+dependencies {
+    testImplementation("junit:junit:4.13.2")
 }

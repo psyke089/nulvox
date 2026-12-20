@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Emscripten's Embind creates JS function wrappers at runtime. Restrict
+     executable resources to the two packaged scripts, excluding model data. -->
+<meta http-equiv="Content-Security-Policy" content="
+    default-src 'none';
+    script-src https://nulvox.invalid/occt-import-js.js https://nulvox.invalid/import.js 'unsafe-eval';
+    connect-src https://nulvox.invalid/occt-import-js.wasm https://nulvox.invalid/input">
+<script src="occt-import-js.js"></script>
+<script src="import.js"></script>

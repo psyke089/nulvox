@@ -1,0 +1,20 @@
+Nulvox uses Open CASCADE Technology (OCCT) for STEP import through
+occt-import-js. The two library files occt-import-js.js and
+occt-import-js.wasm are unmodified from the occt-import-js 0.0.23 package.
+
+occt-import-js by Viktor Kovacs and contributors
+GNU Lesser General Public License, version 2.1 (license.occt-import-js.txt)
+Source and build scripts
+https://github.com/kovacsv/occt-import-js/tree/0.0.23
+https://registry.npmjs.org/occt-import-js/-/occt-import-js-0.0.23.tgz
+
+Open CASCADE Technology 7.6.1 by Open CASCADE SAS and contributors
+GNU Lesser General Public License, version 2.1 (license.occt.txt)
+with the Open CASCADE exception (OCCT_LGPL_EXCEPTION.txt)
+Source
+https://github.com/Open-Cascade-SAS/OCCT/tree/V7_6_1
+
+These libraries are provided without warranty. To use a modified compatible
+build, replace the two library files under app/src/main/assets/step/ and
+rebuild Nulvox with ./gradlew assembleDebug. The application's own adapter
+is in import.js and StepImporter.kt.
