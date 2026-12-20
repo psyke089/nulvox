@@ -21,9 +21,9 @@ manager. It does not edit, save, or upload model files.
 - **Minimal interface:** prefer clear icons over text captions and avoid
   unnecessary explanatory copy. Controls still need accessible labels for
   assistive technology.
-- **Futuristic visual style:** use a restrained cyberpunk-inspired palette and
-  visual details, balanced with strong contrast, legibility, and intuitive
-  controls. The interface should feel polished rather than busy.
+- **Futuristic visual style:** give Nulvox a distinctive cyberpunk identity:
+  a sleek, immersive future-facing interface with vivid accents, strong
+  contrast, legible controls, and an uncluttered layout.
 
 ## 3. Functional requirements
 
@@ -121,6 +121,23 @@ load time should be assessed against representative assemblies.
 
 ## 6. Interaction and visual design
 
+### Visual identity
+
+- Use a dark theme exclusively throughout the app. Do not provide a light
+  theme or switch the app's theme with the system setting.
+- Make the app feel like a futuristic interface for inspecting digital
+  objects: precise geometry, crisp lines, dark surfaces, and luminous neon
+  accents. Explore cyan, electric blue, violet, and magenta as a coherent
+  palette rather than using every accent at once.
+- Give controls and panels a polished, technical character through thoughtful
+  depth, subtle glow, and restrained geometric detail. Avoid decorative noise,
+  long explanatory copy, and effects that compete with the model.
+- Keep the model clearly readable against the background. Lighting and visual
+  effects should reveal its shape, including small details, and maintain
+  contrast between the model, controls, and surrounding surfaces.
+
+### Interaction and motion
+
 - Keep the model large and visually dominant.
 - Use a small set of icon-led controls for open, reset view, object list, and
   share. Add concise tooltips or accessible names where needed, rather than
@@ -128,11 +145,27 @@ load time should be assessed against representative assemblies.
 - Use familiar touch gestures and make the reset-view action easy to find.
 - Let the object list overlay or dock without permanently shrinking the model
   view; make it easy to hide again.
-- Use a dark, high-contrast base with restrained neon accents as the initial
-  cyberpunk direction. Do not let effects reduce model clarity or control
-  readability.
+- Use smooth, cohesive transitions between views and for opening or closing
+  panels. Motion should feel responsive and futuristic, maintain the user's
+  context, and never delay interaction unnecessarily.
+- Respect Android's animation settings and provide an immediate or reduced
+  motion experience when animations are disabled or reduced by the system.
 - Provide accessible names, adequate touch targets, and support for Android
   font/display scaling where text is shown.
+
+### App icon
+
+- Design and create an original, recognizable Nulvox launcher icon that fits
+  the app's futuristic cyberpunk identity and suggests its 3D viewer purpose.
+  It should remain clear at small launcher sizes without relying on tiny text.
+- Provide an Android adaptive icon with separate foreground and background
+  layers and a monochrome layer for supported themed icons. Follow Android's
+  current icon guidance: use a 108 × 108 dp canvas, keep essential foreground
+  artwork within the central 66 × 66 dp safe zone, and let the launcher apply
+  its mask. Provide a suitable legacy launcher icon for Android 7 (API 24–25).
+- Check the icon against different launcher mask shapes, light and dark
+  wallpapers, and themed icon rendering. See [Android's adaptive icon
+  guidance](https://developer.android.com/develop/ui/compose/system/icon_design_adaptive).
 
 ## 7. Technical baseline
 
